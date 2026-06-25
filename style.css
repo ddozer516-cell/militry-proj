@@ -65,8 +65,6 @@ header {
 /* ================= HERO SECTION ================= */
 .hero {
   height: 100vh;
-  background: linear-gradient(rgba(5, 25, 14, 0.6), rgba(5, 25, 14, 0.85)), 
-              url('https://images.unsplash.com/photo-1508098682722-e99c43a406b2?q=80&w=1920&auto=format&fit=crop');
   background-size: cover;
   background-position: center;
   background-attachment: fixed;

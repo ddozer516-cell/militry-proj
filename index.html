@@ -3,10 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Kick Off | منصة حجز الملاعب الأولى</title>
+  <title>Goal Zone | منصة حجز الملاعب الأولى</title>
   <link rel="stylesheet" href="style.css">
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <!-- إضافة مكتبة أيقونات FontAwesome للوجو الاحترافي -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
@@ -14,12 +13,10 @@
   <!-- تفاعل الصوت الخفي -->
   <audio id="hover-sound" src="https://assets.mixkit.co/active_storage/sfx/2568/2568-84.wav" preload="auto"></audio>
   <audio id="click-sound" src="https://assets.mixkit.co/active_storage/sfx/2571/2571-84.wav" preload="auto"></audio>
-  <audio id="nav-sound" src="https://assets.mixkit.co/active_storage/sfx/2019/2019-84.wav" preload="auto"></audio>
 
   <!-- ================= NAVBAR ================= -->
   <header>
     <nav class="navbar">
-      <!-- تلبية الطلب: إضافة لوجو (أيقونة كرة قدم متحركة بجانب كلمة Kick Off) -->
       <h1 class="logo"><i class="fa-solid fa-ranking-star" style="color: #22c55e; margin-left: 8px;"></i>Kick Off</h1>
       <ul class="nav-links">
         <li><a href="#" class="nav-item">الرئيسية</a></li>
@@ -34,12 +31,11 @@
   </header>
 
   <!-- ================= HERO SECTION ================= -->
-  <!-- تلبية الطلب: تم تغيير خلفية الـ Hero لصورة مميزة جداً لملعب كرة قدم احترافي خلف العبارة مباشرة -->
-  <section class="hero animate-fade-in" style="background: linear-gradient(rgba(5, 25, 14, 0.55), rgba(5, 25, 14, 0.85)), url('https://images.unsplash.com/photo-1508098682722-e99c43a406b2?q=80&w=1920&auto=format&fit=crop');">
+  <section class="hero animate-fade-in" style="background: linear-gradient(rgba(5, 25, 14, 0.65), rgba(5, 25, 14, 0.9)), url('https://cdn.pixabay.com/photo/2016/11/29/03/42/michelangelo-1867121_1280.jpg'); background-size: cover; background-position: center;">
     <div class="hero-text">
       <h2>احجز ملعبك الاحترافي الآن بكل سهولة</h2>
       <p>أفضل ملاعب كرة القدم العشبية والمضاءة في انتظارك أنت وفريقك.</p>
-      <a href="booking.html" class="btn btn-gradient nav-link-sound">احجز الآن</a>
+      <a href="booking.html" class="btn btn-gradient sound-trigger">احجز الآن</a>
     </div>
   </section>
 
@@ -66,8 +62,7 @@
     <h2 class="section-title">الملاعب المتميزة</h2>
     <div class="field-container">
       <div class="field-card glass-card">
-        <!-- تلبية الطلب: تزويد صورة مخصصة وبجودة عالية لخانة الملعب الخماسي 5x5 -->
-        <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?q=80&w=600&auto=format&fit=crop" alt="الملعب الخماسي 5x5">
+        <img src="https://cdn.pixabay.com/photo/2017/07/11/00/10/football-2492103_600.jpg" alt="الملعب الخماسي 5x5">
         <div class="card-content">
           <h3>الملعب الخماسي 5x5</h3>
           <p>مناسب للمباريات السريعة والتحديات الصغيرة.</p>
@@ -105,14 +100,12 @@
   <section class="gallery" id="gallery">
     <h2 class="section-title">معرض الصور</h2>
     <div class="gallery-grid">
-      <!-- تلبية الطلب: تزويد صورة واضحة وممتازة في خانة مرافق 1 -->
-      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1560272564-c83b66b1ad12?q=80&w=500&auto=format&fit=crop" alt="مرافق 1 - شبكة الملعب والكرة"></div>
-      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?q=80&w=400&auto=format&fit=crop" alt="مرافق 2"></div>
-      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1529900748604-07564a03e7a6?q=80&w=400&auto=format&fit=crop" alt="مرافق 3"></div>
-      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?q=80&w=400&auto=format&fit=crop" alt="مرافق 4"></div>
-      <!-- تلبية الطلب: تزويد صورة واضحة واحترافية في خانة مرافق 5 (غرف الملابس/المرافق المودرن) -->
-      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1431324155629-1a6edd1dee1a?q=80&w=500&auto=format&fit=crop" alt="مرافق 5 - لقطة حماسية من المباراة"></div>
-      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1510566337590-2fc1f21d0faa?q=80&w=400&auto=format&fit=crop" alt="مرافق 6"></div>
+      <div class="gallery-item"><img src="https://cdn.pixabay.com/photo/2015/01/26/22/40/child-613199_600.jpg" alt="مرافق 1"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1518604666860-9ed391f76460?q=80&w=400&auto=format&fit=crop" alt="مرافق 2"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1544698310-74ea9d1c8258?q=80&w=400&auto=format&fit=crop" alt="مرافق 3"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1568194157720-8eae79a9479a?q=80&w=400&auto=format&fit=crop" alt="مرافق 4"></div>
+      <div class="gallery-item"><img src="https://cdn.pixabay.com/photo-2014/10/14/20/24/soccer-488700_600.jpg" alt="مرافق 5"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1579952365103-2fc11f99715d?q=80&w=400&auto=format&fit=crop" alt="مرافق 6"></div>
     </div>
   </section>
 
@@ -128,18 +121,18 @@
           <li>مياه مجانية للفريق</li>
           <li>كرة مباراة احترافية</li>
         </ul>
-        <a href="booking.html" class="btn btn-gradient nav-link-sound">احجز الآن</a>
+        <a href="booking.html" class="btn btn-gradient sound-trigger">احجز الآن</a>
       </div>
       <div class="price-card glass-card featured-plan">
         <div class="badge">الأكثر طلباً</div>
-        <h3>الاشتراق الشهري</h3>
+        <h3>الاشتراك الشهري</h3>
         <div class="amount">750 EGP<span>/ شهرياً</span></div>
         <ul>
           <li>4 حجووزات شهرياً (خماسي)</li>
           <li>توفير 25% من السعر الأصلي</li>
           <li>طقم تدريب مجاني لمرة واحدة</li>
         </ul>
-        <a href="booking.html" class="btn btn-gradient nav-link-sound">اشترك الآن</a>
+        <a href="booking.html" class="btn btn-gradient sound-trigger">اشترك الآن</a>
       </div>
     </div>
   </section>

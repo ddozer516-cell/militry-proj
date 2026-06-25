@@ -1,6 +1,4 @@
 document.addEventListener("DOMContentLoaded", () => {
-  
-  // 1) تشغيل الأصوات التفاعلية (Hover & Click)
   const hoverSound = document.getElementById("hover-sound");
   const clickSound = document.getElementById("click-sound");
   
@@ -25,9 +23,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // 2) أنيميشن عداد الأرقام التلقائي (Statistics Counter)
   const counters = document.querySelectorAll('.counter');
-  
   const startCounter = (counter) => {
     const target = +counter.getAttribute('data-target');
     const count = +counter.innerText;
@@ -53,7 +49,6 @@ document.addEventListener("DOMContentLoaded", () => {
     observer.observe(statsSection);
   }
 
-  // 3) الأسئلة الشائعة
   const faqItems = document.querySelectorAll('.faq-item');
   faqItems.forEach(item => {
     item.addEventListener('click', () => {
